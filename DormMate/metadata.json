@@ -1,0 +1,8 @@
+{
+  "name": "DormMate",
+  "description": "Campus communication and student housing management platform for streamlined dormitory life.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
